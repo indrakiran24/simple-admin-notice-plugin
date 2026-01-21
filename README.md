@@ -1,0 +1,1 @@
+# simple-admin-notice-plugin
